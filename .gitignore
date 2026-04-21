@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+temp_msg.cpp
+temp_msg_bin
+temp_web_msg.cpp
+temp_web_msg_bin
+dist/
+client/dist/
+.DS_Store
